@@ -1,0 +1,17 @@
+# Cadidates of our favorite free open source add-ons
+
+* http://addons.alfresco.com/addons/alfresco-bart-backup-and-recovery-tool
+* http://addons.alfresco.com/addons/alfresco-ubuntu-install-script
+* http://addons.alfresco.com/addons/audit-share
+* http://addons.alfresco.com/addons/human-readable-emails-alfresco-share
+* http://addons.alfresco.com/addons/javascript-console
+* http://addons.alfresco.com/addons/media-viewers
+* http://addons.alfresco.com/addons/share-site-logo-customisation
+* http://addons.alfresco.com/addons/alfresco-share-folder-search
+* http://addons.alfresco.com/addons/alfresco-share-and-search
+* http://addons.alfresco.com/addons/reset-password-dialog
+* http://addons.alfresco.com/addons/twitter-dashlets
+* https://github.com/share-extras/github-dashlets
+* https://github.com/atolcd/alfresco-share-import-export
+* https://github.com/atolcd/alfresco-unzip-action
+* https://github.com/atolcd/alfresco-spacetpl-customviews
