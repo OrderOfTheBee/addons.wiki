@@ -17,3 +17,4 @@ Name | URL | Comment(s) | License | legal owner | Versions
  |  https://github.com/atolcd/alfresco-share-import-export |   |   |   |   |
  |  https://github.com/atolcd/alfresco-unzip-action |   |   |   |   |
  |  https://github.com/atolcd/alfresco-spacetpl-customviews |   |   |   |   |
+ |  https://github.com/dgradecak/alfresco-mvc/tree/dev | s. [#1](https://github.com/OrderOfTheBee/addons/issues/1#issuecomment-53404193)  |   |   |   |
