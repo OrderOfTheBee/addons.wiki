@@ -18,4 +18,6 @@ Name | URL | Comment(s) | License | legal owner / lead | Versions
  | https://github.com/atolcd/alfresco-share-import-export |   |   |   |   |
  | https://github.com/atolcd/alfresco-unzip-action |   |   |   |   |
  | https://github.com/atolcd/alfresco-spacetpl-customviews |   |   |   |   |
- | https://github.com/dgradecak/alfresco-mvc/tree/dev | s. [#1](https://github.com/OrderOfTheBee/addons/issues/1#issuecomment-53404193)  |   |   |   |
+ | https://github.com/dgradecak/alfresco-mvc/tree/dev | s. [#1]
+ | https://addons.alfresco.com/addons/alvex | | LGPL | www.alvexsoftware.com | |
+ | https://addons.alfresco.com/addons/alvex-datagrid | | LGPL | www.alvexsoftware.com | |(https://github.com/OrderOfTheBee/addons/issues/1#issuecomment-53404193)  |   |   |   |
