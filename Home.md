@@ -4,8 +4,10 @@ TODO
 
 ## Requirements, Rules and other Regulations 
 
-TODO
+[[General rules for addon inclusion]]
+[[Addon acceptance criteria]]
+[[Rules for addon re-evaluations]]
 
 ## Work in Progress
 
-[[Cadidates of our favorite free open source add ons]]
+[[Candidates of our favorite free open source add ons]]
