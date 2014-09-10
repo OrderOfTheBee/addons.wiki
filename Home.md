@@ -4,9 +4,9 @@ TODO
 
 ## Requirements, Rules and other Regulations 
 
-[[General rules for addon inclusion]]
-[[Addon acceptance criteria]]
-[[Rules for addon re-evaluations]]
+* [[General rules for addon inclusion]]
+* [[Addon acceptance criteria]]
+* [[Rules for addon re-evaluations]]
 
 ## Work in Progress
 
