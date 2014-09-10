@@ -1,4 +1,4 @@
-Welcome to the addons wiki!
+## Purpose of ADDONS
 
 TODO
 
