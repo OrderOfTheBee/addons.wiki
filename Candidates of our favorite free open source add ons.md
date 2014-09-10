@@ -1,4 +1,4 @@
-# Cadidates of our favorite free open source add-ons
+# Candidates of our favorite free open source add-ons
 
 Name | URL | Comment(s) | License | legal owner / lead | Versions
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------
