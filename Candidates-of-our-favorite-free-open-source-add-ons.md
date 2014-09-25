@@ -21,4 +21,4 @@ Name | URL | Comment(s) | License | legal owner / lead | Versions
  | https://github.com/dgradecak/alfresco-mvc/tree/dev | s. [#1]
  | https://addons.alfresco.com/addons/alvex | | LGPL | www.alvexsoftware.com | |
  | https://addons.alfresco.com/addons/alvex-datagrid | | LGPL | www.alvexsoftware.com | |(https://github.com/OrderOfTheBee/addons/issues/1#issuecomment-53404193)  |   |   |   |
-| | https://github.com/zaizi/alfresco-recommendations | | GPL | www.zaizi.com | | 
+| | https://github.com/zaizi/alfresco-recommendations | | GPL | www.zaizi.com | Zaizi.ltd | 
