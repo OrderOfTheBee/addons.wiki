@@ -22,3 +22,5 @@ Name | URL | Comment(s) | License | legal owner / lead | Versions
  | https://addons.alfresco.com/addons/alvex | | LGPL | www.alvexsoftware.com | |
  | https://addons.alfresco.com/addons/alvex-datagrid | | LGPL | www.alvexsoftware.com | |(https://github.com/OrderOfTheBee/addons/issues/1#issuecomment-53404193)  |   |   |   |
 | Alfresco Recommendations | https://github.com/zaizi/alfresco-recommendations | | GPL | www.zaizi.com | | 
+| Alfresco Virus Alert | https://github.com/fegorama/alfviral |  | GPL | www.fegor.com | 1.3.0.420 |
+| Alfresco Audio Transcriber | https://github.com/fegorama/aat | Beta | GPL | www.fegor.com | 1.0 |
