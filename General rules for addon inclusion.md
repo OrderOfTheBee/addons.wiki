@@ -11,7 +11,7 @@ We encourage addon authors and commercial entities to consider licenses approved
 We recognise that integration addons may need to work with 3rd-party libraries or applications that may not be under the control of the addon author. If those 3rd-party libraries or applications do not meet the basic requirements above, the following are refined requirements for inclusion:
 
 - a significant portion (>= 75 %) of the features / use cases the addon provides is usable free of charge either with a free (potentially unsupported) version, a reduced functionality version or a limited trial version of any 3rd-party component
-- any 3rd-party component used is covered by basic documentation of the APIs used by the addon either in a public form (i.e. web-based wiki, blogs), bundled with the addon or packaged with a version of the component that conforms to the previous requirement
+- any 3rd-party component is covered by basic documentation of the APIs used by the addon either in a public form (i.e. web-based wiki, blogs), bundled with the addon or packaged with a version of the component that conforms to the previous requirement
 
 ## State
 
