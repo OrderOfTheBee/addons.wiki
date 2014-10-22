@@ -1,6 +1,6 @@
 # [Non-technical](https://github.com/OrderOfTheBee/addons/wiki/General-rules-for-addon-inclusion)
 
-| No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/Addon-acceptance-criteria#general-guidelines) | Item |
+| No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Item |
 ---: | --- | :--- | ---
 1 | License | must | allow addon evaluation and/or non-commercial use free of charge
 2 | License | must | >= 75% features / functions usable with free / reduced function / trial version of required commercial 3rd-party component(s)
@@ -14,7 +14,7 @@
 
 # [Technical](https://github.com/OrderOfTheBee/addons/wiki/Addon-acceptance-criteria)
 
-| No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/Addon-acceptance-criteria#general-guidelines) | Item |
+| No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Item |
 ---: | --- | :--- | ---
 1 | | | 
 2 | | | 
