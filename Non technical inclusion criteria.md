@@ -32,3 +32,9 @@ We require all addons to be listed on the official [Alfresco Addons site](http:/
 * information about licensing and nature of addon, i.e. installable extension to Repository/Share, tooling or other
 * (claimed) compatibility with a current version of Alfresco
 * link to either source code or installable binary downloads
+
+## Documentation
+
+* Any addon must be accompanied with documentation on how to install, configure and use it in a sufficient manner. An unfamiliar user should require only one (step-by-step) pass of the documentation to succeed in these aspects without encountering noticable errors, requiring multiple restarts or asking for support/help in a public forum or mailing list.
+* The addon documentation must list any dependencies on other addons, third-party components or environments with the respective version range(s) of supported releases.
+* The documentation must clearly state which minimal version of Alfresco is required / supported.
