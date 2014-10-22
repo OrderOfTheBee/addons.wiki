@@ -10,4 +10,9 @@ As sure as development practices are ever changing, so are the requirements outl
 * Installation and configuration of an extension addon must not require manual copying of individual files or editing existing configuration files in the Alfresco web application(s) other than alfresco-global.properties or share-config-custom.xml.
 * The addon must be accompanied with documentation on how to install, configure and use it in a sufficient manner. An unfamiliar user should require only one (step-by-step) pass of the documentation to succeed in these aspects without encountering noticable errors, requiring multiple restarts or asking for support/help in a public forum or mailing list.
 * The addon documentation must list any dependencies on other addons, third-party components or environments with the respective version range(s) of supported releases. The documentation must clearly state which minimal version of Alfresco is required / supported.
-* Those parts of the addon that are available in source artifact form should have build tooling in place to allow re- or custom building. This tooling must produce a result that matches the pre-built variant when no changes have been made to the source artifact form. The build tool should be based on community accepted standard technology, e.g. Maven for extension addons in JAR/AMP form.
+
+## Build / Source
+
+* Those parts of the addon that are available in source artifact form should have build tooling in place to allow re- or custom building.
+* Build tooling must produce a result that matches the pre-built variant when no changes have been made to the source artifact form.
+* The build tool should be based on community accepted standard technology, e.g. Maven for extension addons in JAR/AMP form.
