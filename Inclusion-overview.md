@@ -1,27 +1,32 @@
-# [Non-technical](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria)
+## [Non-technical](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria)
 
 | No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Item |
 ---: | --- | :--- | ---
-1 | License | must | allow addon evaluation and/or non-commercial use free of charge
+1 | [License](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#licensing) | must | allow addon evaluation and/or non-commercial use free of charge
 2 | License | must | >= 75% features / functions usable with free / reduced function / trial version of required commercial 3rd-party component(s)
 3 | License | must | allow access to addon source code covered by license
 4 | License | should | required 3rd-party component(s) covered by public or bundled documentation (specific to APIs used by addon)
-5 | State | must | public release for "beta" or "production" use
+5 | [State](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#state) | must | public release for "beta" or "production" use
 6 | State | must | release with distinct version number scheme
-7 | State | must | listed on [addons.alfresco.com](http://addons.alfresco.com) or committment to list
-8 | State | must | documentation on licensing, nature of addon, release state and minimal compatible release of Alfresco
-9 | State | must | link to either source code or installable binary downloads
+7 | [Publication](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#public-listing) | must | listed on [addons.alfresco.com](http://addons.alfresco.com) or committment to list
+8 | Publication | must | documentation on licensing, nature of addon, release state and minimal compatible release of Alfresco
+9 | Publication | must | link to either source code or installable binary downloads
+10 | [Documentation](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#documentation) | must | any | sufficient documentation on installation, configuration and general usage
+11 | Documentation | must | any | 
 
-# [Technical](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria)
+## [Technical](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria)
 
-| No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Item |
+| No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Addon variant | Item |
 ---: | --- | :--- | ---
-1 | | | 
-2 | | | 
-3 | | | 
-4 | | | 
-5 | | | 
-6 | | | 
-7 | | | 
-8 | | | 
-9 | | | 
+1 | [Artifacts](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria#packaging--artifacts) | must | extension | available in package form that either supports installing from command line, via build tools or as drop-in, or uploading into Alfresco data dictionary at runtime
+2 | Artifacts | should | extension | provide AMP/JAR for installation via build tool
+3 | Artifacts | should | extension | provide AMP for installation via command line (MMT)
+4 | Artifacts | should | extension | provide JAR for drop-in
+5 | Artifacts | should | extension | provide ACP for upload into Alfresco data dictionary at runtime
+6 | Artifacts | must | tooling | available in package form that either supports platform-standard install tools, custom automated install or simple archive extraction into final runnable state
+7 | Artifacts | must not | any | require build from source level
+8 | Artifacts | may | any | externalize optional features in separate artifacts / packages
+9 | Artifacts | must not | any | require manual copying / editing of configuration files apart from alfresco-global.properties / share-config-custom.xml
+10 | [Build](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria#build-source) | should | any | source provided with build tooling
+11 | Build | must | any | build tooling produces result identical to pre-built artifacts for unchanged source
+12 | Build | should | extension | use Maven to build AMP/JAR
