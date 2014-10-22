@@ -17,7 +17,7 @@
 ## [Technical](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria)
 
 | No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Addon variant | Item |
----: | --- | :--- | ---
+---: | --- | :--- | --- | ---
 1 | [Artifacts](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria#packaging--artifacts) | must | extension | available in package form that either supports installing from command line, via build tools or as drop-in, or uploading into Alfresco data dictionary at runtime
 2 | Artifacts | should | extension | provide AMP/JAR for installation via build tool
 3 | Artifacts | should | extension | provide AMP for installation via command line (MMT)
