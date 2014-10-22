@@ -11,8 +11,8 @@
 7 | [Publication](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#public-listing) | must | listed on [addons.alfresco.com](http://addons.alfresco.com) or committment to list
 8 | Publication | must | documentation on licensing, nature of addon, release state and minimal compatible release of Alfresco
 9 | Publication | must | link to either source code or installable binary downloads
-10 | [Documentation](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#documentation) | must | any | sufficient documentation on installation, configuration and general usage
-11 | Documentation | must | any | 
+10 | [Documentation](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#documentation) | must | sufficient documentation on installation, configuration and general usage
+11 | Documentation | must | list dependencies on addons / 3rd-party components / environments with respective version (ranges)
 
 ## [Technical](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria)
 
