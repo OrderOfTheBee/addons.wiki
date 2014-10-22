@@ -8,8 +8,6 @@ As sure as development practices are ever changing, so are the requirements outl
 * An addon that provides tooling to work with an Alfresco installation must be available as an installable package (depending on the platform), an extractable archive or an automated installer.
 * Users must not be required to build the addon themselves and should find a versioned release of the addon on the homepage of the addon or a site being linked to. Optional elements of the addon may be provided in separate artifacts.
 * Installation and configuration of an extension addon must not require manual copying of individual files or editing existing configuration files in the Alfresco web application(s) other than alfresco-global.properties or share-config-custom.xml.
-* The addon must be accompanied with documentation on how to install, configure and use it in a sufficient manner. An unfamiliar user should require only one (step-by-step) pass of the documentation to succeed in these aspects without encountering noticable errors, requiring multiple restarts or asking for support/help in a public forum or mailing list.
-* The addon documentation must list any dependencies on other addons, third-party components or environments with the respective version range(s) of supported releases. The documentation must clearly state which minimal version of Alfresco is required / supported.
 
 ## Build / Source
 
