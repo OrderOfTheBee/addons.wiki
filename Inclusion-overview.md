@@ -1,4 +1,4 @@
-# [Non-technical](https://github.com/OrderOfTheBee/addons/wiki/General-rules-for-addon-inclusion)
+# [Non-technical](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria)
 
 | No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Item |
 ---: | --- | :--- | ---
@@ -12,7 +12,7 @@
 8 | State | must | documentation on licensing, nature of addon, release state and minimal compatible release of Alfresco
 9 | State | must | link to either source code or installable binary downloads
 
-# [Technical](https://github.com/OrderOfTheBee/addons/wiki/Addon-acceptance-criteria)
+# [Technical](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria)
 
 | No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Item |
 ---: | --- | :--- | ---
