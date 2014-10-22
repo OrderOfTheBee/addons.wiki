@@ -12,7 +12,7 @@ The purpose of the ADDONS committee is:
 ## Addon listing
 
 * [[General guidelines]]
-* [[Inclusion overview]] (checklist-style)
+* [[Inclusion criteria overview]] (checklist-style)
     * [[Non technical inclusion criteria]]
     * [[Technical inclusion criteria]]
 * [[Rules for addon re-evaluations]]
