@@ -19,5 +19,6 @@ The purpose of the ADDONS committee is:
 
 ## Work in Progress
 
+* [[Submitted addons]]
 * [[Candidates of our favorite free open source add ons]]
 * [[Missing addons]]
