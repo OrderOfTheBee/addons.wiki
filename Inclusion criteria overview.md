@@ -13,6 +13,7 @@
 9 | Publication | must | link to either source code or installable binary downloads
 10 | [Documentation](https://github.com/OrderOfTheBee/addons/wiki/Non-technical-inclusion-criteria#documentation) | must | sufficient documentation on installation, configuration and general usage
 11 | Documentation | must | list dependencies on addons / 3rd-party components / environments with respective version (ranges)
+12 | ... | ... | ...
 
 ## [Technical](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria)
 
@@ -30,3 +31,34 @@
 10 | [Build](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria#build-source) | should | any | source provided with build tooling
 11 | Build | must | any | build tooling produces result identical to pre-built artifacts for unchanged source
 12 | Build | should | extension | use Maven to build AMP/JAR
+13 | Configuration | must | extension | use either (web-)extension, module context or customization approach to add addon-specific configuration files
+14 | Configuration | must not | extension | override Alfresco configuration files in the deployed web application
+15 | Configuration | must not | extension | override Alfresco out-of-the-box Spring beans / configuration sections without explicit and detailed documentation of changes and user interaction
+16 | Configuration | must not | Repository extension | override Alfresco out-of-the-box properties without documentation and user interaction
+17 | Configuration | should | Repository extension | provide addon-specific properties to configure functionality
+18 | Configuration | should | Share extension | support configuration of functionality using configuration sections / Surf extension modules
+19 | Configuration | should | Share extension | support configuration of functionality using configuration sections / Surf extension modules
+20 | API | should | use Public Java or Script API primarily
+21 | API | should | use public Alfresco service beans
+22 | API | must | use runAs() instead of unsecured private service beans to execute code with elevated privileges or as substitute for other users
+23 | API | must not | require existence of super user called "admin" (e.g. runAs(work, "admin"))
+24 | API | should | provide own services using proper interfaces and private/public bean separation
+25 | API | should | use automatic resource management over user transactions
+26 | API | should | use Alfresco Full Text Search (FTS) syntax and query operations over Lucene
+27 | API | should | use database-bound queries for transactional data retrieval (FTS with query consistency or selectNodes)
+28 | Misc / Java | must not | create or manipulate threads directly (e.g. sleep / interrupt)
+29 | Misc / Java | must not | re-package Alfresco class files or otherwise hide / override them based on classpath loader behaviour
+30 | Misc / Java | must not | require bytecode instrumentation except for experimental features
+31 | ... | ... | ...
+
+## [Compatibility](https://github.com/OrderOfTheBee/addons/wiki/Compatibility-inclusion-criteria)
+
+| No | Category | [Type](https://github.com/OrderOfTheBee/addons/wiki/General-guidelines#requirement-relevance-types) | Item |
+---: | --- | :--- | ---
+1 | Alfresco | must | support Alfresco Community Edition 4.2.e/f
+2 | Alfresco | must not | require deprecated or EoL'ed features / components (Explorer, Lucene, AVM...)
+3 | Alfresco | should | single distribution for all supported versions of Alfresco
+4 | Web interface | must | support two or more of Alfresco supported browsers
+5 | Web interface | should not | require installation of 3rd party browser plugins
+6 | Web interface | should not | require customization of browser settings
+7 | ... | ... | ...
