@@ -37,7 +37,7 @@
 16 | Configuration | must not | Repository extension | override Alfresco out-of-the-box properties without documentation and user interaction
 17 | Configuration | should | Repository extension | provide addon-specific properties to configure functionality
 18 | Configuration | should | Share extension | support configuration of functionality using configuration sections / Surf extension modules
-19 | Configuration | should | Share extension | support configuration of functionality using configuration sections / Surf extension modules
+19 | ~~Configuration~~ | ~~should~~ | ~~Share extension~~ | ~~support configuration of functionality using configuration sections / Surf extension modules~~ (struck as duplicat of #18)
 20 | API | should | extension | use Public Java or Script API primarily
 21 | API | should | Repository extension | use public Alfresco service beans
 22 | API | must | Repository extension | use runAs() instead of unsecured private service beans to execute code with elevated privileges or as substitute for other users
@@ -49,7 +49,8 @@
 28 | Misc / Java | must not | extension | create or manipulate threads directly (e.g. sleep / interrupt)
 29 | Misc / Java | must not | extension | re-package Alfresco class files or otherwise hide / override them based on classpath loader behaviour
 30 | Misc / Java | must not | extension | require bytecode instrumentation except for experimental features
-31 | ... | ... | ... | ...
+31 | Misc / Java | should not | extension | re-package Alfresco JavaScript, Freemarker or static web asset files or otherwise hide / ovveride them based on classpath loader behaviour
+32 | ... | ... | ... | ...
 
 ## [Compatibility](https://github.com/OrderOfTheBee/addons/wiki/Compatibility-inclusion-criteria)
 
