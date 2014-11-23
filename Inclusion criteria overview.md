@@ -37,19 +37,18 @@
 16 | Configuration | must not | Repository extension | override Alfresco out-of-the-box properties without documentation and user interaction
 17 | Configuration | should | Repository extension | provide addon-specific properties to configure functionality
 18 | Configuration | should | Share extension | support configuration of functionality using configuration sections / Surf extension modules
-19 | Configuration | should | Share extension | support configuration of functionality using configuration sections / Surf extension modules
-20 | API | should | extension | use Public Java or Script API primarily
-21 | API | should | Repository extension | use public Alfresco service beans
-22 | API | must | Repository extension | use runAs() instead of unsecured private service beans to execute code with elevated privileges or as substitute for other users
-23 | API | must not | extension | require existence of super user called "admin" (e.g. runAs(work, "admin"))
-24 | API | should | Repository extension | provide own services using proper interfaces and private/public bean separation
-25 | API | should | Repository extension | use automatic transaction management over user transactions
-26 | API | should | extension | use Alfresco Full Text Search (FTS) syntax and query operations over Lucene
-27 | API | should | Repository extension | use database-bound queries for transactional data retrieval (FTS with query consistency or selectNodes)
-28 | Misc / Java | must not | extension | create or manipulate threads directly (e.g. sleep / interrupt)
-29 | Misc / Java | must not | extension | re-package Alfresco class files or otherwise hide / override them based on classpath loader behaviour
-30 | Misc / Java | must not | extension | require bytecode instrumentation except for experimental features
-31 | ... | ... | ... | ...
+19 | API | should | extension | use Public Java or Script API primarily
+20 | API | should | Repository extension | use public Alfresco service beans
+21 | API | must | Repository extension | use runAs() instead of unsecured private service beans to execute code with elevated privileges or as substitute for other users
+22 | API | must not | extension | require existence of super user called "admin" (e.g. runAs(work, "admin"))
+23 | API | should | Repository extension | provide own services using proper interfaces and private/public bean separation
+24 | API | should | Repository extension | use automatic transaction management over user transactions
+25 | API | should | extension | use Alfresco Full Text Search (FTS) syntax and query operations over Lucene
+26 | API | should | Repository extension | use database-bound queries for transactional data retrieval (FTS with query consistency or selectNodes)
+27 | Misc / Java | must not | extension | create or manipulate threads directly (e.g. sleep / interrupt)
+28 | Misc / Java | must not | extension | re-package Alfresco class files or otherwise hide / override them based on classpath loader behaviour
+29 | Misc / Java | must not | extension | require bytecode instrumentation except for experimental features
+30 | ... | ... | ... | ...
 
 ## [Compatibility](https://github.com/OrderOfTheBee/addons/wiki/Compatibility-inclusion-criteria)
 
