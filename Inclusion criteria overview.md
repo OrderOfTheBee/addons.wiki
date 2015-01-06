@@ -31,7 +31,7 @@
 10 | [Build](https://github.com/OrderOfTheBee/addons/wiki/Technical-inclusion-criteria#build-source) | should | any | source provided with build tooling
 11 | Build | must | any | build tooling produces result identical to pre-built artifacts for unchanged source
 12 | Build | should | extension | use Maven to build AMP/JAR
-13 | Configuration | must | extension | use either (web-)extension, module context or customization approach to add addon-specific configuration files
+13 | Configuration | must | extension | use either (web-)extension, module context, META-INF (in JAR) or customization approach to add addon-specific configuration files
 14 | Configuration | must not | extension | override Alfresco configuration files in the deployed web application
 15 | Configuration | must not | extension | override Alfresco out-of-the-box Spring beans / configuration sections without explicit and detailed documentation of changes and user interaction
 16 | Configuration | must not | Repository extension | override Alfresco out-of-the-box properties without documentation and user interaction
@@ -50,7 +50,8 @@
 29 | Misc / Java | must not | extension | re-package Alfresco class files or otherwise hide / override them based on classpath loader behaviour
 30 | Misc / Java | must not | extension | require bytecode instrumentation except for experimental features
 31 | Misc / Java | should not | extension | re-package Alfresco JavaScript, Freemarker or static web asset files or otherwise hide / ovveride them based on classpath loader behaviour
-32 | ... | ... | ... | ...
+32 | Configuration | should | extension | support end user / customer override of web scripts via (web-)extension approach |
+33 | ... | ... | ... | ...
 
 ## [Compatibility](https://github.com/OrderOfTheBee/addons/wiki/Compatibility-inclusion-criteria)
 
