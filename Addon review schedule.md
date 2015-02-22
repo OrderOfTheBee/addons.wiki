@@ -33,4 +33,5 @@ No | Name | Submitter | Submitted via | Link | Notes
 19 | Alvex Datagrid |  | [GitHub issues #1]((https://github.com/OrderOfTheBee/addons/issues/1#issuecomment-53404193)) | [addons.alfresco.com listing](https://addons.alfresco.com/addons/alvex-datagrid) |
 20 | Alfresco @mvc |  | wiki | [GitHub repo](https://github.com/dgradecak/alfresco-mvc/tree/dev) |
 21 | Alfresco Virus Alert |  | wiki | [GitHub repo](https://github.com/fegorama/alfviral) |
-22 | Alfresco Audio Transcriber |  | wiki | [GitHub repo](https://github.com/fegorama/aat) |  
+22 | Alfresco Audio Transcriber |  | wiki | [GitHub repo](https://github.com/fegorama/aat) |
+23 | Document Notification | Tahir Malik | wiki | [addons.alfresco.com listing](http://addons.alfresco.com/addons/document-notification) |  
