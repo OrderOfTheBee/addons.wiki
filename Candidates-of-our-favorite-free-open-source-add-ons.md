@@ -24,3 +24,4 @@ Name | URL | Comment(s) | License | legal owner / lead | Versions
 | Alfresco Recommendations | https://github.com/zaizi/alfresco-recommendations | | GPL | www.zaizi.com | | 
 | Alfresco Virus Alert | https://github.com/fegorama/alfviral |  | GPL | www.fegor.com | 1.3.0.420 |
 | Alfresco Audio Transcriber | https://github.com/fegorama/aat | Beta | GPL | www.fegor.com | 1.0 |
+| Document Notification (http://addons.alfresco.com/addons/document-notification) | https://github.com/shazada/cntz-document-notification | | GPL | Tahir Malik | 1.0.2 |
