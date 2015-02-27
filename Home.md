@@ -22,3 +22,4 @@ The purpose of the ADDONS committee is:
 * [[Addons submitted for inclusion]]
 * [[Candidates of our favorite free open source add ons]]
 * [[Missing addons]]
+* [[Electronic Signature addons]]
