@@ -4,7 +4,7 @@ The following addons have been prioritized (and assigned) for review by members 
 
 No | Name | Submitter | Submitted via | Link | Reviewer | Schedule | Notes
 --- | --- | --- | --- | --- | --- | --- | ---
-1 | Uploader Plus |  | mailing list / wiki | [listing](https://addons.alfresco.com/addons/uploader-plus) | [Axel Faust](https://github.com/AFaust) | Early March 2015 | informal review done by Angel Borroy (Dezember 2014)
+ |  |  |  |  |  |  | 
 
 ## Backlog
 
