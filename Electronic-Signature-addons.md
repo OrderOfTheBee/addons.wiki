@@ -1,4 +1,4 @@
-_**Note:**_ Since NPAPI lack of support in Google Chrome last September 2015 no applet based addon will run on this browser.
+_**Note:**_ Since NPAPI lack of support in Google Chrome last September 2015 no applet based addon will run on this browser. Mainly X509 Certificate (Client) addons are affected by this restriction.
 ## Classification criteria
 * **X509 Certificate (Client)** Electronic Signature operation is performed on client machine, by using a certificate physically owned by the user. It produces an attached (e. g. PAdES format) or detached (e. g. XAdES format using .xsig extension) electronic signature file.
 * **X509 Certificate (Server)** Electronic Signature operation is performed on server machine (Alfresco), by using a certificate physically stored on this server. User allows the operation by identification mechanisms (e. g. user / password). It produces an attached or detached electronic signature file.
