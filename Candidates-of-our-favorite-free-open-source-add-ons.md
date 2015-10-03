@@ -1,15 +1,15 @@
-* Share Site Creators
-** Allows to control site creation by Alfresco group
-** Available at https://github.com/jpotts/share-site-creators
-* Alfresco Firma
-** Allows electronic signature based on electronic certificate
-** Available at https://github.com/keensoft/alfresco-firma-pdf
-* Alfresco Audit Analysis and Reporting (AAAR)
-** Allows integration with Pentaho and analytics reports
-** Available at http://fcorti.com/alfresco-audit-analysis-reporting/
-* Alfresco Shell Tools
-** Shell scripts useful for Alfresco system administrators
-** https://github.com/bmejias/alfresco-shell-tools
-* Alfresco Etherpad Integration
-** Allow document edition collaborative in real time
-** https://github.com/cetra3/etherpad-alfresco
+1. Share Site Creators
+* Allows to control site creation by Alfresco group
+* Available at https://github.com/jpotts/share-site-creators
+2. Alfresco Firma
+* Allows electronic signature based on electronic certificate
+* Available at https://github.com/keensoft/alfresco-firma-pdf
+3. Alfresco Audit Analysis and Reporting (AAAR)
+* Allows integration with Pentaho and analytics reports
+* Available at http://fcorti.com/alfresco-audit-analysis-reporting/
+4. Alfresco Shell Tools
+* Shell scripts useful for Alfresco system administrators
+* https://github.com/bmejias/alfresco-shell-tools
+5. Alfresco Etherpad Integration
+* Allow document edition collaborative in real time
+* https://github.com/cetra3/etherpad-alfresco
