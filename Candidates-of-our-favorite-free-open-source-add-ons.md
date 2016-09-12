@@ -6,6 +6,10 @@ Alfresco Firma
 * Allows electronic signature based on electronic certificate
 * Available at https://github.com/keensoft/alfresco-firma-pdf
 
+esign-cert (replaces Alfresco Firma)
+* Allows electronic signature based on electronic certificate
+* https://github.com/keensoft/alfresco-esign-cert
+
 Alfresco Audit Analysis and Reporting (AAAR)
 * Allows integration with Pentaho and analytics reports
 * Available at http://fcorti.com/alfresco-audit-analysis-reporting/
