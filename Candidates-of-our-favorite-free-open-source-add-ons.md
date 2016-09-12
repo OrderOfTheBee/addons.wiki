@@ -21,3 +21,7 @@ Alfresco Shell Tools
 Alfresco Etherpad Integration
 * Allow document edition collaborative in real time
 * https://github.com/cetra3/etherpad-alfresco
+
+Site Logo Customization for Alfresco Share
+* Allows to set a different logo for each Alfresco Site
+* https://github.com/douglascrp/alfresco-share-site-logo-customization
