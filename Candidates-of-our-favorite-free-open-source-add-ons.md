@@ -25,3 +25,7 @@ Alfresco Etherpad Integration
 Site Logo Customization for Alfresco Share
 * Allows to set a different logo for each Alfresco Site
 * https://github.com/douglascrp/alfresco-share-site-logo-customization
+
+Site Discussions Email
+* Provides email notification of changes in Share Site Discussions and allows replying to posts via email
+* https://github.com/malariagen/alfresco-discussions
