@@ -1,4 +1,4 @@
-This outlines the non-technical rules concerning inclusion of addons into our managed list of Alfresco addons. Technical criteria are outlined in the corresponding [wiki article](Addon acceptance criteria).
+This outlines the non-technical rules concerning inclusion of addons into our managed list of Alfresco addons. Technical criteria are outlined in the corresponding [wiki article](Inclusion criteria overview).
 
 ## Licensing
 
